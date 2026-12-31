@@ -1,0 +1,4 @@
+deltalake>=1.7,<2
+pyarrow>=19
+kafka-python>=2.2,<3
+psycopg[binary]>=3.2,<4
